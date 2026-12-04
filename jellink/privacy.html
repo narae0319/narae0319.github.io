@@ -28,12 +28,13 @@
 
 <section id="ko" lang="ko">
 <h1>Jellink 개인정보처리방침</h1>
-<p class="meta">시행일 2026-11-26 · 개발자 Narae0319 · 문의 aicompany0319@gmail.com</p>
+<p class="meta">시행일 2026-12-04 · 개발자 Narae0319 · 문의 aicompany0319@gmail.com</p>
 <p>Narae0319(이하 "개발자")은 모바일 게임 "Jellink"(패키지 ID com.jellinkgame.app, 이하 "앱")를 제공합니다. 이 방침은 앱을 쓸 때 어떤 정보가 어떻게 처리되는지 설명합니다.</p>
 
 <h2>1. 요약</h2>
 <ul>
-  <li>앱은 계정, 로그인, 개발자 서버가 없습니다. 개발자가 직접 받거나 보관하는 개인정보는 없습니다.</li>
+  <li>앱은 계정, 로그인, 개발자 서버가 없습니다. 개발자가 이름·이메일 같은 개인정보를 직접 받거나 보관하지 않습니다.</li>
+  <li>앱은 게임이 어떻게 쓰이는지 알기 위해 Google Firebase Analytics로 익명의 이용 통계(판 시작·종료, 이어하기 여부 등)를 수집합니다. 이 통계에는 이름·계정·연락처가 들어 있지 않습니다.</li>
   <li>게임 진행 상황은 이용자의 기기에 저장되며 개발자에게 전송되지 않습니다.</li>
   <li>앱에는 Google AdMob 광고가 포함되어 있으며, 광고 제공을 위해 Google(AdMob SDK)이 일부 정보를 수집합니다. 이 정보는 Google Play의 데이터 보안 항목에 "수집 및 공유됨"으로 표시되어 있습니다.</li>
   <li>앱은 만 13세 이상을 대상으로 하며 어린이 대상 앱이 아닙니다.</li>
@@ -41,7 +42,7 @@
 </ul>
 
 <h2>2. 개발자가 직접 받는 정보</h2>
-<p>없습니다. 앱은 이름, 이메일, 전화번호, 정확한 위치, 연락처, 사진 같은 정보를 요청하지 않습니다. 개발자 서버가 없어 개발자에게 전송되는 데이터도 없습니다. 다만 앱에 포함된 광고 SDK(Google AdMob)가 아래 3항의 정보를 수집합니다.</p>
+<p>개발자는 이름, 이메일, 전화번호, 정확한 위치, 연락처, 사진 같은 정보를 받지 않습니다. 앱은 이런 정보를 요청하지 않으며 개발자 서버도 없습니다. 다만 게임을 개선하기 위해 아래 3-1항의 익명 이용 통계를 Google Firebase Analytics로 수집하고, 앱에 포함된 광고 SDK(Google AdMob)가 아래 3항의 정보를 수집합니다.</p>
 <p>기기 안에는 게임 진행 상황, 점수 기록, 캐릭터 도감, 소리·진동 등 설정이 저장됩니다. 이 데이터는 개발자에게 전달되지 않습니다. 기기의 백업 기능을 켜 두면 이용자 본인의 백업에 포함될 수 있습니다.</p>
 <p>"공유" 버튼을 누르면 앱이 점수 이미지 카드를 만들어 기기 안의 앱 캐시에 임시로 저장한 뒤, 점수 문구와 함께 기기의 공유 화면으로 넘깁니다. 문구와 이미지는 이용자가 고른 앱으로만 전달되며 개발자 서버로 전송되지 않습니다. 개발자는 그 내용을 받지 않습니다.</p>
 
@@ -59,8 +60,22 @@
 </table>
 </div>
 <p>Google이 이 정보를 어떻게 쓰는지는 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>과 <a href="https://policies.google.com/technologies/partner-sites">Google이 앱을 사용하는 사이트나 앱의 정보를 사용하는 방법</a>에서 확인할 수 있습니다.</p>
-<p>광고는 두 가지 형태로 나옵니다. 게임 오버 때 이용자가 선택해서 보는 보상 광고(광고 보고 이어하기)와, 드물게 나오는 전면 광고(4판에 1회 이하, 3분 이상 간격, 처음 2판은 없음)입니다. 배너 광고는 없습니다.</p>
+<p>광고는 두 가지 형태로 나옵니다. 이용자가 선택해서 보는 보상 광고(광고 보고 이어하기, 캐릭터 열기)와 전면 광고입니다. 전면 광고는 무한 모드와 오늘의 판에서는 판을 몇 번 끝낸 뒤 가끔, 모험 모드에서는 새 번호에 처음 들어갈 때 한 번 나옵니다. 배너 광고는 없습니다.</p>
 <p>유럽 지역(EEA 등)에서는 광고 개인정보 동의 창이 표시되며, 이용자의 선택에 따라 광고가 제공됩니다.</p>
+
+<h2>3-1. 이용 통계(Google Firebase Analytics)가 수집하는 정보</h2>
+<p>앱은 이용 통계를 위해 Google Firebase Analytics를 사용합니다. 아래 정보는 개발자가 만든 Firebase 프로젝트로 전송되며, Google이 개발자를 대신해 처리합니다.</p>
+<div class="table-wrap">
+<table>
+  <thead><tr><th>수집 주체</th><th>수집 항목</th><th>이용 목적</th></tr></thead>
+  <tbody>
+    <tr><td>Google (Firebase Analytics)</td><td>앱 인스턴스 ID(앱을 설치할 때마다 만들어지는 임의의 값. 이용자 계정과 연결되지 않으며 앱을 지우면 새로 만들어짐)</td><td>이용자 수와 재방문 집계</td></tr>
+    <tr><td>Google (Firebase Analytics)</td><td>게임 이용 기록(판 이름과 모드, 판 시작·종료·중간에 나감, 둔 수, 걸린 시간, 끝난 이유, 달성한 목표 수, 점수, 최고 단계, 저장된 판을 다시 열었는지, 이어하기 사용 횟수와 이어하기 광고 시청 여부, 사용한 아이템 종류, 전면 광고 노출, 체험 가이드 진행)</td><td>어려운 판 찾기와 게임 개선</td></tr>
+    <tr><td>Google (Firebase Analytics)</td><td>기기 정보(기기 모델, 운영체제 버전, 언어)와 IP 주소에서 얻은 대략적인 지역</td><td>이용 통계, 지역별 집계</td></tr>
+  </tbody>
+</table>
+</div>
+<p>애널리틱스는 광고 ID를 수집하지 않도록 설정되어 있으며, 광고 맞춤에 쓰이지 않습니다. 통계는 개인을 알아보는 용도로 쓰지 않고, 이용자 ID도 설정하지 않습니다. 통계 수집은 광고 동의 절차가 끝나 광고를 요청할 수 있는 상태가 된 뒤에 시작되며, 동의가 필요한 지역(유럽 등)에서는 동의 선택에 따릅니다. 동의 확인이 끝나기 전의 이용 기록은 기기 메모리에만 잠시 있고 전송되지 않으며, 동의하지 않으면 버려집니다. 수집 항목과 처리 방식은 <a href="https://support.google.com/analytics/answer/11582702">Google Analytics 개인정보 안내</a>에서도 볼 수 있습니다. 이용자·이벤트 단위의 이용 기록은 14개월 동안 보관됩니다. 개인을 알아볼 수 없게 집계된 통계는 그 뒤에도 남을 수 있습니다.</p>
 
 <h2>4. 광고 ID 재설정과 맞춤 광고 해제 방법</h2>
 <p>이용자는 기기 설정에서 직접 선택할 수 있습니다.</p>
@@ -69,6 +84,7 @@
   <li>광고 ID 삭제 또는 맞춤 광고 해제. 같은 화면에서 "광고 ID 삭제" 또는 맞춤 광고 사용 해제를 선택합니다.</li>
 </ul>
 <p>메뉴 이름과 위치는 기기 제조사와 안드로이드 버전에 따라 다를 수 있습니다. 맞춤 광고를 해제해도 광고는 계속 표시될 수 있으나 관심사 기반으로 맞춰지지 않습니다.</p>
+<p>유럽 등 동의가 필요한 지역에서는 앱 설정의 "광고 개인정보 설정"에서 동의를 바꾸면 이후 통계 수집에도 반영됩니다. 그 밖의 지역에서는 앱 데이터 삭제 또는 앱 제거로 앱 인스턴스 ID가 새로 만들어집니다.</p>
 
 <h2 id="data-deletion">5. 보유 기간과 데이터 삭제 요청</h2>
 <p>개발자는 이용자의 개인정보를 서버에 보관하지 않으므로 개발자가 보유하는 개인정보가 없습니다. 기기 안에 저장된 게임 데이터는 아래 방법으로 직접 지울 수 있습니다.</p>
@@ -77,9 +93,10 @@
   <li>앱 제거(삭제)</li>
 </ul>
 <p>Google이 광고와 관련해 처리하는 정보의 삭제나 열람은 Google 계정의 광고 설정 또는 Google의 안내에 따라 요청할 수 있습니다. 그 밖에 궁금한 점은 아래 문의처로 보내 주세요.</p>
+<p>통계는 이용자 계정과 연결되어 있지 않아 개발자가 특정 이용자의 기록을 찾아 지울 수 없습니다. 기기에서 앱 데이터를 지우거나 앱을 제거하면 앱 인스턴스 ID가 바뀌어 이후 기록은 이전 기록과 이어지지 않습니다.</p>
 
 <h2>6. 제3자 제공과 위탁</h2>
-<p>개발자는 이용자의 개인정보를 판매하지 않습니다. 앱에 포함된 Google AdMob SDK가 3항의 정보를 Google로 전송하며, 그 밖에 개발자가 제3자에게 제공하는 정보는 없습니다.</p>
+<p>개발자는 이용자의 개인정보를 판매하지 않습니다. 앱에 포함된 Google AdMob SDK와 Google Firebase Analytics SDK가 각각 3항과 3-1항의 정보를 Google로 전송하며, 그 밖에 개발자가 제3자에게 제공하는 정보는 없습니다.</p>
 
 <h2>7. 어린이의 개인정보</h2>
 <p>앱은 만 13세 이상을 대상으로 하며 어린이를 대상으로 하지 않습니다. 개발자는 13세 미만 어린이의 정보를 알면서 수집하지 않습니다. 13세 미만 어린이가 앱을 사용한 것을 알게 되신 보호자께서는 아래 문의처로 알려 주세요.</p>
@@ -95,12 +112,13 @@
 
 <section id="en" lang="en">
 <h1>Jellink Privacy Policy</h1>
-<p class="meta">Effective 2026-11-26 · Developer Narae0319 · Contact aicompany0319@gmail.com</p>
+<p class="meta">Effective 2026-12-04 · Developer Narae0319 · Contact aicompany0319@gmail.com</p>
 <p>Narae0319 ("the Developer") provides the mobile game "Jellink" (package ID com.jellinkgame.app, "the App"). This policy explains what information is processed when you use the App.</p>
 
 <h2>1. Summary</h2>
 <ul>
-  <li>The App has no accounts, no sign-in and no Developer server. The Developer does not receive or keep any of your personal information.</li>
+  <li>The App has no accounts, no sign-in and no Developer server. The Developer does not directly receive or keep personal information such as your name or email.</li>
+  <li>To understand how the game is used, the App collects anonymous usage statistics (such as when a game starts or ends and whether you continued) through Google Firebase Analytics. These statistics contain no name, account or contact details.</li>
   <li>Your game progress is stored on your device and is not sent to the Developer.</li>
   <li>The App shows Google AdMob ads. To serve them, Google (through the AdMob SDK) collects some information. This is declared as "collected and shared" in the Data safety section on Google Play.</li>
   <li>The App is for users aged 13 and over. It is not directed to children.</li>
@@ -108,7 +126,7 @@
 </ul>
 
 <h2>2. Information the Developer receives</h2>
-<p>None. The App does not ask for your name, email, phone number, precise location, contacts or photos. There is no Developer server, so no data is sent to the Developer. However, the ad SDK included in the App (Google AdMob) collects the information described in section 3.</p>
+<p>The Developer does not receive your name, email, phone number, precise location, contacts or photos. The App does not ask for them, and there is no Developer server. However, to improve the game the App collects anonymous usage statistics through Google Firebase Analytics as described in section 3-1, and the ad SDK included in the App (Google AdMob) collects the information described in section 3.</p>
 <p>Your device stores your game progress, score records, character collection and settings such as sound and haptics. This data is never sent to the Developer. If you turn on your device's backup feature, it may be included in your own backup.</p>
 <p>When you press "Share", the App creates a score image card, saves it temporarily in the App's cache on your device, and hands it to your device's share sheet together with the score text. The text and image go only to the app you choose and are not sent to any Developer server. The Developer does not receive them.</p>
 
@@ -126,8 +144,22 @@
 </table>
 </div>
 <p>How Google uses this information is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and in <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use our services</a>.</p>
-<p>Ads appear in two forms. One is an optional rewarded ad that you choose to watch at game over to continue. The other is an occasional interstitial ad (at most once every 4 games, at least 3 minutes apart, and none in your first 2 games). There are no banner ads.</p>
+<p>Ads appear in two forms. One is an optional rewarded ad that you choose to watch (to continue a game or to unlock a character). The other is an interstitial ad. In Endless Mode and the Daily Board it appears occasionally after you finish a few games, and in Adventure mode it appears once, the first time you enter a new number. There are no banner ads.</p>
 <p>In Europe (EEA and similar regions) an ad privacy consent form is shown, and ads are served according to your choice.</p>
+
+<h2>3-1. Information collected by usage statistics (Google Firebase Analytics)</h2>
+<p>The App uses Google Firebase Analytics for usage statistics. The items below are sent to a Firebase project created by the Developer and are processed by Google on the Developer's behalf.</p>
+<div class="table-wrap">
+<table>
+  <thead><tr><th>Collected by</th><th>Data</th><th>Purpose</th></tr></thead>
+  <tbody>
+    <tr><td>Google (Firebase Analytics)</td><td>App instance ID (a random value created each time the App is installed; it is not linked to any user account and is replaced with a new one when the App's data is cleared or the App is reinstalled)</td><td>Counting users and returning visits</td></tr>
+    <tr><td>Google (Firebase Analytics)</td><td>Game usage records (game name and mode, game start, end or exit, number of moves, time taken, reason the game ended, number of goals reached, score, highest level, whether a saved game was reopened, number of continues and whether the continue ad was watched, type of item used, interstitial ad impressions, tutorial progress)</td><td>Finding hard games and improving the game</td></tr>
+    <tr><td>Google (Firebase Analytics)</td><td>Device information (device model, OS version, language) and the approximate region derived from the IP address</td><td>Usage statistics and regional totals</td></tr>
+  </tbody>
+</table>
+</div>
+<p>Analytics is configured not to collect the advertising ID and is not used for ad personalization. The statistics are not used to identify individuals, and the App does not set a user ID. Collection starts only after the ad consent step is finished and ads can be requested. In regions where consent is required (such as Europe), it follows your consent choice. Before the consent check is finished, usage records are held only briefly in device memory and are not sent; if you do not consent, they are discarded. You can also read about the items collected and how they are processed in the <a href="https://support.google.com/analytics/answer/11582702">Google Analytics privacy information</a>. Usage records at the user and event level are kept for 14 months. Aggregated statistics that cannot identify anyone may remain after that.</p>
 
 <h2>4. Resetting your advertising ID and turning off personalized ads</h2>
 <p>You can choose this yourself in your device settings.</p>
@@ -136,6 +168,7 @@
   <li>Delete your advertising ID or turn off ad personalization. Choose "Delete advertising ID" or turn off personalized ads on the same screen.</li>
 </ul>
 <p>Menu names and locations vary by device maker and Android version. If you turn off personalization you may still see ads, but they will not be based on your interests.</p>
+<p>In regions where consent is required, such as Europe, changing your consent under "Ad privacy settings" in the App's settings also applies to later statistics collection. In other regions, clearing the App's data or uninstalling the App creates a new app instance ID.</p>
 
 <h2 id="data-deletion-en">5. Retention and data deletion requests</h2>
 <p>The Developer does not keep your personal information on any server, so the Developer holds no personal information about you. You can erase the game data stored on your device yourself.</p>
@@ -144,9 +177,10 @@
   <li>Uninstall the App</li>
 </ul>
 <p>To access or delete information that Google processes for advertising, use the ad settings of your Google Account or Google's own guidance. For anything else, write to the contact address below.</p>
+<p>The statistics are not linked to a user account, so the Developer cannot find and delete the records of a specific user. If you clear the App's data on your device or uninstall the App, the app instance ID changes and later records are no longer linked to earlier ones.</p>
 
 <h2>6. Sharing with third parties</h2>
-<p>The Developer does not sell your personal information. The Google AdMob SDK included in the App sends the information in section 3 to Google. The Developer does not give any other information to third parties.</p>
+<p>The Developer does not sell your personal information. The Google AdMob SDK and the Google Firebase Analytics SDK included in the App send the information in sections 3 and 3-1 to Google respectively. The Developer does not give any other information to third parties.</p>
 
 <h2>7. Children</h2>
 <p>The App is for users aged 13 and over and is not directed to children. The Developer does not knowingly collect information from children under 13. If you are a parent or guardian and learn that a child under 13 has used the App, please tell us at the contact address below.</p>
